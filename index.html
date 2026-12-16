@@ -1364,6 +1364,24 @@ url('./imagenes/hero.webp') center bottom/100% auto no-repeat,
 #100c09!important;background-color:#100c09!important}.hero-contenido{padding:7vw 0 0;max-width:100%}.hero h1{font-size:clamp(34px,10vw,64px);margin-bottom:10px;line-height:.95}.hero h1 span{margin-top:3px}.hero-etiqueta{margin-bottom:12px}.hero p{font-size:14px;margin-bottom:12px;max-width:85%}.hero-botones{gap:8px}.hero-botones a{min-height:40px;min-width:155px;font-size:14px}.hero-texto-movil{display:none}.hero::after{display:none}.nav{min-height:64px}.nav-links{top:64px}.logo-icono{width:44px;height:44px}}
 @media(min-width:721px) and (max-width:1080px){.hero{background-size:62% auto, 62% auto, cover!important;background-position:right center,right center,center}.hero-contenido{max-width:500px}}
 @media(prefers-reduced-motion:reduce){.hero .boton,.hero .boton-borde{animation:none}}
+
+/* Ajuste exclusivo para celulares: portada integrada y navegación */
+@media(max-width:720px){
+  header{background:rgba(15,11,8,.73);backdrop-filter:blur(22px) saturate(135%);-webkit-backdrop-filter:blur(22px) saturate(135%);}
+  .hero{height:154.215581vw;min-height:600px;max-height:1100px;align-items:flex-start!important;background:linear-gradient(180deg,#100c09 0%,#100c09 33%,rgba(16,12,9,.92) 43%,rgba(16,12,9,0) 65%),url('./imagenes/hero.webp') 78% bottom / auto 57% no-repeat,#100c09!important;}
+  .hero > .contenedor{margin:0 auto!important;width:92%;align-self:flex-start;}
+  .hero-contenido{padding:clamp(24px,6vw,44px) 0 0!important;width:100%;max-width:none;}
+  .hero-etiqueta{margin-bottom:15px;}
+  .hero h1{font-size:clamp(36px,11vw,72px);line-height:.96;margin-bottom:15px;}
+  .hero p{font-size:clamp(14px,3.6vw,19px);line-height:1.5;margin-bottom:17px;max-width:100%;}
+  .hero-botones{flex-direction:row;flex-wrap:wrap;align-items:center;gap:9px;}
+  .hero-botones a{flex:1 1 135px;min-width:0;max-width:230px;min-height:46px;padding:0 10px;font-size:clamp(13px,3.4vw,17px);}
+  .hero-botones .icono-cta{width:20px;height:20px;margin-right:7px;}
+  .categorias-pestanas{scrollbar-width:thin;scrollbar-color:var(--principal) #221810;}
+  .categorias-pestanas::after{content:'›';color:var(--principal);font-size:25px;align-self:center;flex:none;}
+}
+@media(max-width:360px){.hero h1{font-size:36px}.hero-botones a{flex-basis:120px}.hero{min-height:590px}}
+
 </style>
 </head>
 
