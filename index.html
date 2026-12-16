@@ -1382,6 +1382,11 @@ url('./imagenes/hero.webp') center bottom/100% auto no-repeat,
 }
 @media(max-width:360px){.hero h1{font-size:36px}.hero-botones a{flex-basis:120px}.hero{min-height:590px}}
 
+
+.tarjeta-jugo .foto-jugo{width:145px;height:130px;object-fit:contain;flex-shrink:0;border-radius:12px;background:#242424;}
+.tarjeta-jugo .plato-linea{align-items:center;}
+.tarjeta-jugo .detalle-plato select{display:block;width:100%;margin:7px 0 14px;padding:12px;border:1px solid var(--principal);border-radius:10px;color:white;background:#17120e;font:inherit;}
+@media(max-width:720px){.tarjeta-jugo .foto-jugo{width:92px;height:105px;}.tarjeta-jugo .plato-linea{gap:9px;}.tarjeta-jugo .plato-precio{font-size:14px;white-space:normal;text-align:right;}.tarjeta-jugo .plato-texto h3{font-size:16px;}}
 </style>
 </head>
 
@@ -2448,9 +2453,22 @@ url('./imagenes/hero.webp') center bottom/100% auto no-repeat,
     "nombre": "Tajada de queso (2 und)",
     "precio": 2000,
     "descripcion": "Adición a tu pedido."
-  }
+  },
+{"id": "54", "categoria": "Jugos naturales", "nombre": "Lulo", "precio": 6000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-lulo.webp", "variantes": true},
+{"id": "54-leche", "categoria": "Jugos naturales", "nombre": "Lulo en leche", "precio": 8000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-lulo.webp", "variantes": true, "oculto": true},
+{"id": "55", "categoria": "Jugos naturales", "nombre": "Maracuyá", "precio": 6000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-maracuya.webp", "variantes": true},
+{"id": "55-leche", "categoria": "Jugos naturales", "nombre": "Maracuyá en leche", "precio": 8000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-maracuya.webp", "variantes": true, "oculto": true},
+{"id": "56", "categoria": "Jugos naturales", "nombre": "Mora", "precio": 6000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-mora.webp", "variantes": true},
+{"id": "56-leche", "categoria": "Jugos naturales", "nombre": "Mora en leche", "precio": 8000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-mora.webp", "variantes": true, "oculto": true},
+{"id": "57", "categoria": "Jugos naturales", "nombre": "Fresa", "precio": 6000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-fresa.webp", "variantes": true},
+{"id": "57-leche", "categoria": "Jugos naturales", "nombre": "Fresa en leche", "precio": 8000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-fresa.webp", "variantes": true, "oculto": true},
+{"id": "58", "categoria": "Jugos naturales", "nombre": "Guanábana", "precio": 6000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-guanabana.webp", "variantes": true},
+{"id": "58-leche", "categoria": "Jugos naturales", "nombre": "Guanábana en leche", "precio": 8000, "descripcion": "Vaso de 16 oz · En agua o leche", "imagen": "./imagenes/jugo-guanabana.webp", "variantes": true, "oculto": true},
+{"id": "59", "categoria": "Jugos naturales", "nombre": "Limonada", "precio": 5500, "descripcion": "Vaso de 16 oz", "imagen": "./imagenes/jugo-limonada.webp"},
+{"id": "60", "categoria": "Jugos naturales", "nombre": "Soda italiana frutos rojos", "precio": 8000, "descripcion": "Vaso de 16 oz", "imagen": "./imagenes/jugo-soda-roja.webp"},
+{"id": "61", "categoria": "Jugos naturales", "nombre": "Soda italiana frutos verdes", "precio": 8000, "descripcion": "Vaso de 16 oz", "imagen": "./imagenes/jugo-soda-verde.webp"}
 ];
-    const ICONOS = {Hamburguesas:"🍔", Salchipapas:"🍟", "Perros calientes":"🌭", Patacones:"🍌", Picadas:"🥩", "Otros platos":"🔥"};
+    const ICONOS = {"Jugos naturales":"🥤",Hamburguesas:"🍔", Salchipapas:"🍟", "Perros calientes":"🌭", Patacones:"🍌", Picadas:"🥩", "Otros platos":"🔥"};
     const formato = valor => "$" + Number(valor).toLocaleString("es-CO");
     const carrito = new Map();
     let categoriaActual = "Hamburguesas";
@@ -2488,17 +2506,18 @@ url('./imagenes/hero.webp') center bottom/100% auto no-repeat,
       });
       contenedorProductos.replaceChildren();
       let ultimaCategoria = null;
-      PRODUCTOS.forEach(p=>{
+      PRODUCTOS.filter(p=>!p.oculto).forEach(p=>{
         if(p.categoria!==ultimaCategoria){const h=document.createElement("h2");h.className="grupo-menu";h.id="cat-"+p.categoria;h.textContent=p.categoria;contenedorProductos.append(h);ultimaCategoria=p.categoria;}
         const tarjeta=document.createElement("article");
         tarjeta.className="plato-item"+(elegido===p.id?" seleccionado":"");
         const fila=document.createElement("div");fila.className="plato-linea";
+        if(p.imagen){tarjeta.classList.add("tarjeta-jugo");const img=document.createElement("img");img.className="foto-jugo";img.src=p.imagen;img.alt=p.nombre;img.loading="lazy";fila.append(img);}
         const texto=document.createElement("div");texto.className="plato-texto";
         const titulo=document.createElement("h3");titulo.textContent=p.nombre;
         const receta=document.createElement("p");receta.textContent=p.descripcion;
         texto.append(titulo,receta);
         const acciones=document.createElement("div");acciones.className="plato-acciones";
-        const precio=document.createElement("span");precio.className="plato-precio";precio.textContent=formato(p.precio);
+        const precio=document.createElement("span");precio.className="plato-precio";precio.textContent=p.variantes?"Desde "+formato(p.precio):formato(p.precio);
         const elegir=document.createElement("button");elegir.className="elegir-plato";elegir.type="button";
         elegir.textContent=elegido===p.id?"Elegido ✓":"Elegir +";
         elegir.setAttribute("aria-expanded",String(elegido===p.id));
@@ -2508,13 +2527,15 @@ url('./imagenes/hero.webp') center bottom/100% auto no-repeat,
         const label=document.createElement("label");label.textContent="¿Alguna indicación para este plato?";
         const nota=document.createElement("textarea");nota.placeholder="Ejemplo: sin cebolla, salsa aparte";nota.maxLength=180;
         label.append(nota);
+        let preparacion=null;
+        if(p.variantes){const opciones=document.createElement("label");opciones.textContent="Preparación";preparacion=document.createElement("select");preparacion.setAttribute("aria-label","Preparación del jugo");for(const [v,t] of [["agua","En agua — $6.000"],["leche","En leche — $8.000"]]){const o=document.createElement("option");o.value=v;o.textContent=t;preparacion.append(o);}opciones.append(preparacion);detalles.append(opciones);preparacion.onchange=()=>{precio.textContent=formato(preparacion.value==="leche"?8000:6000);};}
         const filaAcciones=document.createElement("div");filaAcciones.className="detalle-acciones";
         const indicacion=document.createElement("span");indicacion.style.cssText="font-size:12px;color:#aaa";indicacion.textContent="Personaliza antes de agregar";
         const agregar=document.createElement("button");agregar.type="button";agregar.className="sumar-plato";agregar.textContent="🛒 Agregar al carrito";
         agregar.addEventListener("click",()=>{
-          const n=nota.value.trim();const key=`${p.id}||${n}`;
+          const id=preparacion?.value==="leche"?p.id+"-leche":p.id;const n=[preparacion?.value==="agua"?"En agua":"",nota.value.trim()].filter(Boolean).join(" · ");const key=`${id}||${n}`;
           const anterior=carrito.get(key);
-          carrito.set(key,{id:p.id,nota:n,cantidad:(anterior?.cantidad||0)+1});
+          carrito.set(key,{id:id,nota:n,cantidad:(anterior?.cantidad||0)+1});
           guardar();actualizarCarrito();volarAlCarrito(agregar);
           agregar.textContent="✓ Agregado";
           setTimeout(()=>{elegido=null;renderizarMenu();},450);
