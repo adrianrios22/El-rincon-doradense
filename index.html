@@ -7,10 +7,10 @@
   <!-- =========================
        CAMBIAR PARA CADA CLIENTE
        ========================= -->
-  <title>Urban Burger | Restaurante</title>
+  <title>El Rincón Doradense | Restaurante</title>
   <meta
     name="description"
-    content="Hamburguesas artesanales, bebidas, entradas y mucho sabor."
+    content="Hamburguesas, salchipapas, perros calientes, patacones y arepas rellenas. El antojo tiene manda."
   >
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,8 +29,8 @@
       --fondo-3: #171717;
       --tarjeta: #191919;
 
-      --principal: #f2b51d;
-      --principal-claro: #ffd45c;
+      --principal: #ffa35b;
+      --principal-claro: #ffd096;
 
       --texto: #ffffff;
       --texto-gris: #b7b7b7;
@@ -251,7 +251,7 @@
           rgba(0,0,0,.44) 67%,
           rgba(0,0,0,.20) 100%
         ),
-        url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=85&w=1800&auto=format&fit=crop");
+        url("./images/hero.webp");
 
       background-size: cover;
       background-position: center;
@@ -263,7 +263,7 @@
       width: 500px;
       height: 500px;
       border-radius: 50%;
-      background: rgba(242,181,29,.10);
+      background: rgba(255,163,91,.10);
       filter: blur(100px);
       right: -100px;
       top: 60px;
@@ -282,8 +282,8 @@
       padding: 7px 14px;
       margin-bottom: 22px;
       border-radius: 999px;
-      border: 1px solid rgba(242,181,29,.35);
-      background: rgba(242,181,29,.08);
+      border: 1px solid rgba(255,163,91,.35);
+      background: rgba(255,163,91,.08);
       color: var(--principal);
       font-size: 12px;
       letter-spacing: 1.5px;
@@ -496,7 +496,7 @@
 
     .promo-box {
       background:
-        linear-gradient(120deg, #d89900, var(--principal), #ffd258);
+        linear-gradient(120deg, #7c25b1, var(--principal), #dc9cff);
       color: #111;
       border-radius: 25px;
       padding: 45px;
@@ -831,18 +831,18 @@
     /* =======================================================
        MENÚ ESENCIAL - CAMBIAR COLORES EN :root AL INICIO
        ======================================================= */
-    .menu-esencial {background: radial-gradient(ellipse at 15% 0%,rgba(242,181,29,.07),transparent 55%),var(--fondo-2);}
+    .menu-esencial {background: radial-gradient(ellipse at 15% 0%,rgba(255,163,91,.07),transparent 55%),var(--fondo-2);}
     .menu-cabecera {margin-bottom:32px}
     .categorias-pestanas {display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px;scroll-margin-top:100px}
     .pestana-menu {cursor:pointer;display:flex;align-items:center;gap:9px;padding:13px 19px;border:1.5px solid #484848;border-radius:999px;background:#191919;color:#eee;font-weight:800;transition:border-color .25s,transform .25s,box-shadow .25s,background .25s}
     .pestana-menu:hover {border-color:var(--principal);transform:translateY(-2px)}
-    .pestana-menu.activa {border-color:var(--principal);color:var(--principal);background:#24200e;box-shadow:0 0 0 1px var(--principal),0 0 20px rgba(242,181,29,.26)}
+    .pestana-menu.activa {border-color:var(--principal);color:var(--principal);background:#21152b;box-shadow:0 0 0 1px var(--principal),0 0 20px rgba(255,163,91,.26)}
     .menu-distribucion {display:grid;grid-template-columns:minmax(0,1fr) 345px;gap:26px;align-items:start}
     .lista-productos {background:linear-gradient(150deg,#1c1c1c,#121212);border:1px solid #3a3a3a;border-radius:22px;padding:13px;min-width:0;perspective:1100px}
     .plato-item {position:relative;padding:18px 18px;border-radius:15px;border:2px solid transparent;background:transparent;margin:3px 0;transition:transform .34s cubic-bezier(.2,.9,.2,1.1),box-shadow .34s,border-color .34s,background .34s;z-index:1}
     .plato-item:not(:last-child):after {content:"";position:absolute;left:18px;right:18px;bottom:-4px;height:1px;background:#383838}
-    .plato-item:hover {border-color:#78621e;background:#25231c}
-    .plato-item.seleccionado {z-index:5;transform:translate3d(0,-6px,26px) scale(1.025);border-color:var(--principal);background:linear-gradient(110deg,#302713,#181818 65%);box-shadow:0 17px 0 -10px #9d720d,0 24px 38px #000b,0 0 25px rgba(242,181,29,.23)}
+    .plato-item:hover {border-color:#9a50ba;background:#241b2a}
+    .plato-item.seleccionado {z-index:5;transform:translate3d(0,-6px,26px) scale(1.025);border-color:var(--principal);background:linear-gradient(110deg,#2b153b,#181818 65%);box-shadow:0 17px 0 -10px #702798,0 24px 38px #000b,0 0 25px rgba(255,163,91,.23)}
     .plato-linea {display:flex;align-items:center;gap:14px;justify-content:space-between}
     .plato-texto {min-width:0;flex:1}
     .plato-texto h3 {font-size:19px;font-weight:900;margin-bottom:4px}
@@ -851,7 +851,7 @@
     .plato-precio {color:var(--principal);font-weight:900;font-size:19px;white-space:nowrap}
     .elegir-plato,.sumar-plato {border:1px solid #777;border-radius:12px;padding:9px 13px;background:#111;color:white;font-weight:800;cursor:pointer;white-space:nowrap;transition:.2s}
     .elegir-plato:hover,.plato-item.seleccionado .elegir-plato {background:var(--principal);border-color:var(--principal);color:#111}
-    .detalle-plato {display:none;margin-top:15px;padding-top:14px;border-top:1px solid #5b4a21;animation:aparecer .25s ease}
+    .detalle-plato {display:none;margin-top:15px;padding-top:14px;border-top:1px solid #65347b;animation:aparecer .25s ease}
     .plato-item.seleccionado .detalle-plato {display:block}
     .detalle-plato label {display:block;font-size:13px;font-weight:700;color:#ddd;margin-bottom:7px}
     .detalle-plato textarea {width:100%;min-height:55px;resize:vertical;padding:11px;background:#101010;border:1px solid #555;border-radius:9px;color:#fff;font:inherit}
@@ -925,24 +925,24 @@
 
 
     /* ========================================================
-       INICIO MÓVIL — VERSIÓN 2 CON CARGA VERIFICADA
+       INICIO MÓVIL — PORTADA MORADA APROBADA
        La ilustración conserva la tipografía, los íconos y la foto.
        Los enlaces HTML se alinean encima de los botones dibujados.
-       Imagen externa: ./imagenes/portada.jpg?v=3
-       Escritorio conserva sus estilos originales.
+       Imagen externa: ./images/portada.webp
+       Escritorio utiliza la fotografía morada y texto HTML.
        ======================================================== */
     .carrito-icono-referencia { display: none; }
 
     @media (max-width: 720px) {
       body { padding-bottom: max(72px, 18.75vw); }
 
-      /* Primeros 146 píxeles de la referencia: encabezado. */
+      /* Primeros 125 píxeles de la portada aprobada: encabezado. */
       html.portada-cargada header {
         position: relative;
-        height: 16.898148vw;
+        height: 13.340448vw;
         border: 0;
         backdrop-filter: none;
-        background: #050505 url("./imagenes/portada.jpg?v=3")
+        background: #050505 url("./images/portada.webp")
                     left top / 100vw auto no-repeat;
       }
       html.portada-cargada header .nav { width: 100%; height: 100%; min-height: 0; padding: 0; }
@@ -962,7 +962,7 @@
       html.portada-cargada header .nav-links { top: 100%; z-index: 1001; }
       html.portada-cargada header .menu-movil:focus-visible,
       html.portada-cargada header .logo:focus-visible {
-        outline: 3px solid #ffce00;
+        outline: 3px solid #ffd096;
         outline-offset: -3px;
         opacity: 1;
       }
@@ -970,11 +970,11 @@
       /* Recorte por CSS: muestra la portada, excluye el carrito de ejemplo. */
       html.portada-cargada .hero {
         display: block;
-        height: 142.129630vw;
+        height: 154.215581vw;
         min-height: 0;
         padding: 0;
-        background: #070707 url("./imagenes/portada.jpg?v=3")
-                    left -16.898148vw / 100vw auto no-repeat;
+        background: #070707 url("./images/portada.webp")
+                    left -13.340448vw / 100vw auto no-repeat;
       }
       html.portada-cargada .hero::before, html.portada-cargada .hero::after { display: none; }
       html.portada-cargada .hero > .contenedor,
@@ -1006,12 +1006,12 @@
         border-radius: 4.5vw;
       }
       html.portada-cargada .hero-botones .boton {
-        left: 6.134259%; top: 48.697068%;
-        width: 41.666667%; height: 6.921824%;
+        left: 5.05%; top: 39.89%;
+        width: 36.95%; height: 5.95%;
       }
       html.portada-cargada .hero-botones .boton-borde {
-        left: 6.134259%; top: 57.491857%;
-        width: 39.699074%; height: 6.677524%;
+        left: 5.05%; top: 46.96%;
+        width: 36.95%; height: 5.95%;
       }
       html.portada-cargada .hero-botones a:focus-visible {
         outline: 3px solid white;
@@ -1030,7 +1030,7 @@
         min-height: 72px;
         height: 18.75vw;
         padding: 2.8vw 2.7vw 3vw 4.7vw;
-        border-top: 2px solid #efbd29;
+        border-top: 2px solid #ffa35b;
         background: linear-gradient(115deg, #101010, #0d0d0d);
         box-shadow: none;
         font-family: Arial, sans-serif;
@@ -1055,28 +1055,306 @@
         min-width: 4.4vw; height: 4.4vw;
         padding: 0 .6vw;
         border-radius: 50%;
-        color: #080808; background: #ffca05;
+        color: #080808; background: #ffa35b;
         font-size: 2.9vw;
       }
       #totalMovil {
         border-left: 1px solid #666;
         text-align: center;
         font-size: 4.4vw;
-        color: #ffc500;
+        color: #ffd096;
         white-space: nowrap;
       }
       .ver-carrito-movil {
         display: grid; place-items: center;
         min-height: 9vw;
         padding: 1vw;
-        border: 1px solid #e8b932;
+        border: 1px solid #ffa35b;
         border-radius: 3.5vw;
         white-space: nowrap;
       }
       .whatsapp-flotante { bottom: calc(max(72px, 18.75vw) + 14px); }
     }
 
-  </style>
+  
+    /* EL RINCÓN DORADENSE: colores, escritorio y barra real de la portada aprobada. */
+    body {font-family: 'Barlow', Arial, sans-serif;}
+    .logo {font-family:'Barlow Condensed',sans-serif;line-height:1.05;}
+    .logo-icono {background:transparent;border:2px solid var(--principal);border-radius:50%;}
+    .hero {background-color:#070a13;background-position:right center;background-size:auto 100%;background-repeat:no-repeat;}
+    .hero h1 {font-family:'Barlow Condensed',sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px;}
+    .hero h1 span {display:block;font-family:'Permanent Marker',cursive;font-style:normal;line-height:1.3;}
+    .hero-etiqueta {gap:10px;}
+    .hero-icono-corona,.icono-cta {display:inline-block;flex-shrink:0;}
+    .icono-cta {width:25px;height:25px;margin-right:10px;}
+    .boton {color:#fff;}
+    .hero-botones {flex-direction:column;align-items:flex-start;}
+    .hero-botones a {min-width:210px;}
+    .hero::before {background:rgba(255,163,91,.12);}
+    .whatsapp-flotante {display:none;}
+    .plato-item.seleccionado {border-color:var(--principal)!important;box-shadow:0 8px 30px #ffa35b24;}
+    .carrito-en-vivo {color:#ffd096;}
+    @media(min-width:721px){.hero {background-image:linear-gradient(90deg,#070a13 0%,#070a13f0 32%,#070a1350 65%,transparent),url('./images/hero.webp');}.hero-contenido{max-width:600px;}.hero h1{font-size:clamp(60px,7vw,100px);}}
+    @media(max-width:720px){
+      .barra-carrito-movil{height:64px;min-height:64px;padding:8px 4.5%;grid-template-columns:1.55fr .7fr 1.15fr;border-color:var(--principal);font-size:clamp(11px,3.3vw,18px);}
+      body {padding-bottom:calc(64px + env(safe-area-inset-bottom));}
+      .barra-carrito-movil{padding-bottom:calc(8px + env(safe-area-inset-bottom));height:calc(64px + env(safe-area-inset-bottom));}
+      .resumen-carrito-movil{gap:3vw;}.carrito-icono-referencia{width:6vw;flex-basis:6vw;}
+      .carrito-insignia{background:var(--principal);color:#fff;}
+      #totalMovil {color:#fff;font-size:5vw;}
+      .ver-carrito-movil{min-height:36px;border-color:#fff;border-radius:9px;}
+      html.portada-cargada header {height:13.340448vw;}
+      html.portada-cargada .hero {height:154.215581vw;}
+      html.portada-cargada header .menu-movil{right:3%;width:10%;}
+      html.portada-cargada .hero-botones a {min-width:0;}
+      html.portada-cargada .hero-botones .boton {left:5.05%;top:39.89%;width:36.95%;height:5.95%;}
+      html.portada-cargada .hero-botones .boton-borde {left:5.05%;top:46.96%;width:36.95%;height:5.95%;}
+      html.portada-cargada .hero-botones .icono-cta {display:none;}
+      .hero h1 {letter-spacing:0;}
+    }
+
+  
+    /* ========================================================
+       MULTICOLOR ELEGIDO: NARANJA → MORADO → AZUL
+       El degradado recorre únicamente los bordes (4.5 segundos).
+       Los precios conservan un degradado estático y legible.
+       ======================================================== */
+    @property --recorrido-borde {
+      syntax: '<angle>';
+      initial-value: 0deg;
+      inherits: false;
+    }
+    :root {
+      --multicolor-precio: linear-gradient(100deg, #ff9a52 0%, #ffc078 48%, #ffe1a3 100%);
+    }
+    @keyframes recorrer-borde {
+      from { --recorrido-borde: 0deg; }
+      to { --recorrido-borde: 360deg; }
+    }
+    .elegir-plato,
+    .sumar-plato,
+    .pestana-menu.activa {
+      border: 2px solid transparent;
+      background:
+        linear-gradient(#111111, #111111) padding-box,
+        conic-gradient(from var(--recorrido-borde),
+          #ff751f, #ffbd78, #ffdba0, #fff1d0, #ffdba0, #ffbd78, #ff751f) border-box;
+      color: #fff;
+      animation: recorrer-borde 4.5s linear infinite;
+    }
+    .elegir-plato:hover,
+    .sumar-plato:hover,
+    .pestana-menu.activa:hover,
+    .plato-item.seleccionado .elegir-plato {
+      border-color: transparent;
+      background:
+        linear-gradient(#20172b, #18131e) padding-box,
+        conic-gradient(from var(--recorrido-borde),
+          #ff751f, #ffbd78, #ffdba0, #fff1d0, #ffdba0, #ffbd78, #ff751f) border-box;
+      color: #fff;
+    }
+    .pestana-menu.activa {
+      box-shadow: 0 0 16px #a94db62b;
+    }
+    .plato-item:hover,
+    .plato-item:focus-within,
+    .plato-item.seleccionado {
+      border-color: transparent !important;
+      background:
+        linear-gradient(110deg, #271b32, #181818 65%) padding-box,
+        conic-gradient(from var(--recorrido-borde),
+          #ff751f, #ffbd78, #ffdba0, #fff1d0, #ffdba0, #ffbd78, #ff751f) border-box;
+      animation: recorrer-borde 4.5s linear infinite;
+      box-shadow: 0 8px 25px #ffdba024;
+    }
+    .plato-precio { color: #ffac7a; }
+    @supports ((background-clip: text) or (-webkit-background-clip: text)) {
+      .plato-precio {
+        background: var(--multicolor-precio);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+      }
+    }
+    .elegir-plato:focus-visible,
+    .sumar-plato:focus-visible,
+    .pestana-menu:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) {
+      .elegir-plato, .sumar-plato, .pestana-menu.activa,
+      .plato-item:hover, .plato-item:focus-within, .plato-item.seleccionado {
+        animation: none;
+      }
+    }
+
+  
+    /* ========================================================
+       CARRITO MULTICOLOR + RECORRIDO MÁS VISIBLE
+       Naranja, morado y azul. Texto quieto e interiores oscuros.
+       ======================================================== */
+    .carrito-lateral,
+    .boton-finalizar,
+    .controles-cantidad button,
+    .ver-carrito-movil {
+      border: 2px solid transparent;
+      background:
+        linear-gradient(#111111, #111111) padding-box,
+        conic-gradient(from var(--recorrido-borde),
+          #ff751f, #ffbd78, #ffdba0, #fff1d0, #ffdba0, #ffbd78, #ff751f) border-box;
+      animation: recorrer-borde 4.5s linear infinite;
+      color: #fff;
+    }
+    .carrito-lateral {box-shadow:0 0 16px #ff751f17,0 0 30px #5350e72b,0 17px 35px #0008;}
+    .boton-finalizar {min-height:52px;box-shadow:0 0 15px #b15aa53b;}
+    .boton-finalizar:hover {
+      background:
+        linear-gradient(#271b32, #18131e) padding-box,
+        conic-gradient(from var(--recorrido-borde),
+          #ff751f, #ffbd78, #ffdba0, #fff1d0, #ffdba0, #ffbd78, #ff751f) border-box;
+      color:#fff;
+    }
+    .elegir-plato,.sumar-plato {box-shadow:0 0 10px #ff751f26,0 0 17px #5350e72b;}
+    .pestana-menu.activa {box-shadow:0 0 12px #ff751f26,0 0 22px #5350e73b;}
+    .plato-item:hover,.plato-item:focus-within,.plato-item.seleccionado {
+      box-shadow:0 0 13px #ff751f26,0 0 24px #5350e73b;
+    }
+    .carrito-subtotal strong,.item-carrito .subtotal-linea,#totalMovil {color:#ffac7a;}
+    @supports ((background-clip:text) or (-webkit-background-clip:text)) {
+      .carrito-subtotal strong,.item-carrito .subtotal-linea,#totalMovil,
+      .carrito-encabezado .mini-titulo {
+        background:var(--multicolor-precio);
+        -webkit-background-clip:text;
+        background-clip:text;
+        color:transparent;
+        -webkit-text-fill-color:transparent;
+      }
+    }
+    @media(max-width:720px) {
+      .barra-carrito-movil {
+        border:solid transparent;
+        border-width:2px 0 0;
+        background:
+          linear-gradient(#101010,#0d0d0d) padding-box,
+          conic-gradient(from var(--recorrido-borde),
+            #ff751f,#ffbd78,#ffdba0,#fff1d0,#ffdba0,#ffbd78,#ff751f) border-box;
+        animation:recorrer-borde 4.5s linear infinite;
+        box-shadow:0 -3px 15px #ffdba02b;
+      }
+      .ver-carrito-movil {border-color:transparent;}
+      #totalMovil {font-size:clamp(15px,4.3vw,27px);}
+      .barra-carrito-movil {grid-template-columns:1.5fr 1fr 1.25fr;}
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .carrito-lateral,.boton-finalizar,.controles-cantidad button,
+      .ver-carrito-movil,.barra-carrito-movil {animation:none;}
+    }
+
+  
+    /* ========================================================
+       CORRECCIÓN EXCLUSIVA DE ESCRITORIO (más de 720 px)
+       Contenido centrado en dos columnas, fotografía integrada.
+       La portada y todos los estilos móviles permanecen intactos.
+       ======================================================== */
+    @media (min-width: 721px) {
+      .hero {
+        min-height: clamp(650px, 52vw, 780px);
+        isolation: isolate;
+        background-image: radial-gradient(ellipse at 76% 50%, #231338 0%, #0b0d19 43%, #070a13 76%);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+      }
+      .hero > .contenedor {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        column-gap: clamp(24px, 4vw, 64px);
+        align-items: center;
+      }
+      .hero-contenido {
+        grid-column: 1;
+        width: 100%;
+        max-width: 560px;
+        padding: 72px 0 92px;
+      }
+      .hero::before {
+        width: min(44vw, 600px);
+        height: 76%;
+        top: 12%;
+        right: max(4vw, calc((100vw - 1200px) / 2));
+        background: #9b3be31a;
+        filter: blur(80px);
+        z-index: 0;
+        pointer-events: none;
+      }
+      .hero::after {
+        content: '';
+        position: absolute;
+        z-index: 1;
+        top: 0;
+        bottom: 0;
+        right: max(2vw, calc((100vw - 1280px) / 2));
+        width: min(54vw, 700px);
+        background: url('./images/hero.webp') center 44% / cover no-repeat;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 23%, #000 88%, transparent 100%);
+        mask-image: linear-gradient(90deg, transparent 0%, #000 23%, #000 88%, transparent 100%);
+        pointer-events: none;
+      }
+      .hero-etiqueta {
+        margin-bottom: 24px;
+        border-radius: 12px;
+        padding: 8px 15px;
+        font-size: 12px;
+        letter-spacing: 1.6px;
+      }
+      .hero h1 {
+        font-size: clamp(55px, 5.8vw, 84px);
+        line-height: .98;
+        letter-spacing: -1px;
+        margin-bottom: 22px;
+      }
+      .hero h1 span {
+        font-size: 1.3em;
+        line-height: 1.22;
+        margin-top: 8px;
+      }
+      .hero .hero-texto-escritorio {
+        display: block;
+        max-width: 435px;
+        font-size: clamp(16px, 1.3vw, 19px);
+        line-height: 1.65;
+        margin-bottom: 28px;
+      }
+      .hero .hero-texto-movil { display: none; }
+      .hero-botones { gap: 12px; }
+      .hero-botones a {
+        min-height: 54px;
+        min-width: 225px;
+        border-radius: 12px;
+        font-size: 18px;
+        padding: 0 23px;
+      }
+      .hero-botones .icono-cta { width: 26px; height: 26px; }
+    }
+    @media (min-width: 721px) and (max-width: 1000px) {
+      .hero { min-height: 650px; }
+      .hero > .contenedor { grid-template-columns: 1.08fr .92fr; column-gap: 15px; }
+      .hero-contenido { padding: 66px 0 90px; }
+      .hero h1 { font-size: clamp(52px, 6.3vw, 63px); }
+      .hero::after { right: 0; width: 52%; background-position: center 44%; }
+      .hero .hero-texto-escritorio { max-width: 350px; }
+    }
+
+  
+:root{--multicolor-precio:linear-gradient(100deg,#ff9a52,#ffd096);--principal:#ffa35b;--principal-claro:#ffd096;--fondo:#100d0b;--fondo-2:#17120e;--tarjeta:#211912}
+header{background:rgba(15,11,8,.72);backdrop-filter:blur(18px)} .logo-icono{object-fit:contain;width:54px;height:54px;border:0;border-radius:8px} .logo{font-size:clamp(18px,3.8vw,25px)}
+.hero{background:linear-gradient(90deg,#100c09 0%,transparent 65%),url('./images/hero.webp') right center/cover no-repeat!important}.hero::after{display:none!important}.hero::before{display:none}.hero h1 span{font-size:1.05em}.hero p{max-width:390px}.hero .boton,.hero .boton-borde{border:2px solid transparent;background:linear-gradient(#21170f,#21170f) padding-box,conic-gradient(from var(--recorrido-borde),#ff8c36,#ffe6aa,#9b4a14,#ff8c36) border-box;animation:recorrer-borde 4.5s linear infinite;color:white}
+.lista-productos{background:#15110e}.plato-item,.plato-item:hover,.plato-item.seleccionado,.plato-item:focus-within{background:linear-gradient(90deg,#090705d9,#090705a8),url('./images/fondo.webp') center/cover!important;border:1px solid #78512e!important;margin:8px 0}.plato-texto h3{color:#ffc18a}.plato-texto p{color:#eee}.grupo-menu{scroll-margin-top:105px;color:var(--principal);padding:17px 12px 5px;font-family:'Barlow Condensed',sans-serif;font-size:29px;text-transform:uppercase}.promo-box{background:linear-gradient(120deg,#b65b23,#ffa35b,#ffd096)}
+@media(max-width:720px){.hero{min-height:0;height:154.215581vw;display:flex;align-items:flex-start;background:linear-gradient(180deg,#100c09 0%,#100c09 36%,transparent 68%),url('./images/hero.webp') right bottom/auto 65% no-repeat!important;background-color:#100c09!important}.hero-contenido{padding:7vw 0 0;max-width:100%}.hero h1{font-size:clamp(34px,10vw,64px);margin-bottom:10px;line-height:.95}.hero h1 span{margin-top:3px}.hero-etiqueta{margin-bottom:12px}.hero p{font-size:14px;margin-bottom:12px;max-width:85%}.hero-botones{gap:8px}.hero-botones a{min-height:40px;min-width:155px;font-size:14px}.hero-texto-movil{display:none}.hero::after{display:none}.nav{min-height:64px}.nav-links{top:64px}.logo-icono{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.hero .boton,.hero .boton-borde{animation:none}}
+</style>
 </head>
 
 
@@ -1094,12 +1372,10 @@
 
       <a href="#inicio" class="logo">
 
-        <div class="logo-icono">
-          🍔
-        </div>
+        <img class="logo-icono" src="./images/logo.webp" alt="Logo El Rincón Doradense">
 
         <div>
-          URBAN <span>BURGER</span>
+          EL RINCÓN <span>DORADENSE</span>
         </div>
 
       </a>
@@ -1160,17 +1436,15 @@
           <!-- CAMBIAR TEXTO PRINCIPAL -->
 
           <h1>
-            Hechas para
-            <span>disfrutar</span>
+            El antojo tiene
+            <span>su rincón</span>
           </h1>
 
 
           <p class="hero-texto-escritorio">
-            Hamburguesas artesanales, ingredientes frescos
-            y combinaciones creadas para convertir cualquier
-            antojo en una experiencia increíble.
+            Arepas rellenas, hamburguesas y mucho más. Descubre el sabor que te hace volver.
           </p>
-          <p class="hero-texto-movil">Hamburguesas artesanales,<br>ingredientes frescos y<br>combinaciones únicas.</p>
+          <p class="hero-texto-movil">Ingredientes frescos y<br>combinaciones únicas.</p>
 
 
           <div class="hero-botones">
@@ -1179,8 +1453,8 @@
               <svg class="icono-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V9a8 8 0 0 1 16 0v2"/><path d="M3 11h18v5H3z"/><path d="M5 16v3h14v-3"/><path d="M2 22h20"/></svg> Ver menú ↓
             </a>
 
-            <a href="#nosotros" class="boton-borde">
-              <svg class="icono-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Conócenos
+            <a href="#ubicacion" class="boton-borde">
+              <svg class="icono-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Contáctanos
             </a>
 
           </div>
@@ -1291,7 +1565,7 @@
             <div id="listaCarrito" class="carrito-productos"><p class="carrito-vacio">Aún no has elegido productos.</p></div>
             <div class="carrito-pie">
               <div class="carrito-subtotal"><span>Subtotal</span><strong id="totalCarrito">$0</strong></div>
-              <p class="carrito-nota">El valor del domicilio se confirma con el restaurante.</p>
+              <p class="carrito-nota">Domicilio por confirmar. Para llevar: costo adicional $500.</p>
               <button class="boton boton-finalizar" id="botonFinalizar" type="button">Continuar pedido →</button>
             </div>
           </aside>
@@ -1312,16 +1586,16 @@
           <div>
 
             <p>
-              PROMOCIÓN DESTACADA
+              PARA COMPARTIR
             </p>
 
             <h2>
-              Combo<br>
-              especial
+              Arepas<br>
+              rellenas
             </h2>
 
             <p>
-              Hamburguesa + papas + bebida
+              Tradición y sabor en cada bocado
             </p>
 
           </div>
@@ -1350,7 +1624,7 @@
         <div class="nosotros-img">
 
           <img
-            src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=85&w=1000&auto=format&fit=crop"
+            src="./images/hero.webp"
             alt="Restaurante"
           >
 
@@ -1360,7 +1634,7 @@
         <div class="nosotros-texto">
 
           <p class="mini-titulo">
-            Nuestra historia
+            Nuestro sabor
           </p>
 
           <h2 class="titulo-seccion">
@@ -1369,16 +1643,14 @@
           </h2>
 
           <p>
-            Urban Burger nació con una idea sencilla:
+            En El Rincón Doradense disfrutamos
             preparar comida deliciosa con ingredientes frescos,
             buenas porciones y una experiencia que haga
             querer volver.
           </p>
 
           <p>
-            Esta sección está preparada para que cada cliente
-            pueda contar la historia de su restaurante,
-            negocio o emprendimiento.
+            Hamburguesas, perros calientes, salchipapas, patacones y arepas rellenas: elige tu antojo y arma tu pedido a tu gusto.
           </p>
 
 
@@ -1435,7 +1707,7 @@
             <!-- CAMBIAR PARA CADA CLIENTE -->
 
             <p>
-              Funza, Cundinamarca
+              Dirección por confirmar
             </p>
 
           </div>
@@ -1454,8 +1726,7 @@
             <!-- CAMBIAR PARA CADA CLIENTE -->
 
             <p>
-              Lunes a domingo<br>
-              12:00 p. m. - 10:00 p. m.
+              Horarios por confirmar
             </p>
 
           </div>
@@ -1474,8 +1745,8 @@
             <!-- CAMBIAR PARA CADA CLIENTE -->
 
             <p>
-              +57 300 123 4567<br>
-              restaurante@email.com
+              <a href="https://wa.me/573208309294" target="_blank" rel="noopener">+57 320 830 9294</a><br>
+              
             </p>
 
           </div>
@@ -1522,8 +1793,7 @@
 
           <a
             class="red-social"
-            href="https://instagram.com"
-            target="_blank"
+            href="#ubicacion" aria-label="Red social pendiente de confirmar"
           >
             📸 Instagram
           </a>
@@ -1531,8 +1801,7 @@
 
           <a
             class="red-social"
-            href="https://facebook.com"
-            target="_blank"
+            href="#ubicacion" aria-label="Red social pendiente de confirmar"
           >
             👍 Facebook
           </a>
@@ -1540,8 +1809,7 @@
 
           <a
             class="red-social"
-            href="https://tiktok.com"
-            target="_blank"
+            href="#ubicacion" aria-label="Red social pendiente de confirmar"
           >
             🎵 TikTok
           </a>
@@ -1573,12 +1841,10 @@
 
           <a href="#inicio" class="logo">
 
-            <div class="logo-icono">
-              🍔
-            </div>
+            <img class="logo-icono" src="./images/logo.webp" alt="Logo El Rincón Doradense">
 
             <div>
-              URBAN <span>BURGER</span>
+              EL RINCÓN <span>DORADENSE</span>
             </div>
 
           </a>
@@ -1627,15 +1893,15 @@
           </a>
 
           <a href="#menu">
-            Bebidas
+            Salchipapas
           </a>
 
           <a href="#menu">
-            Entradas
+            Perros calientes
           </a>
 
           <a href="#menu">
-            Postres
+            Arepas rellenas
           </a>
 
         </div>
@@ -1650,15 +1916,15 @@
           <!-- CAMBIAR -->
 
           <p>
-            📞 +57 300 123 4567
+            📞 <a href="https://wa.me/573208309294" target="_blank" rel="noopener">+57 320 830 9294</a>
           </p>
 
           <p>
-            📍 Funza, Cundinamarca
+            📍 Dirección por confirmar
           </p>
 
           <p>
-            ✉ restaurante@email.com
+            ✉ 
           </p>
 
         </div>
@@ -1669,7 +1935,7 @@
 
       <div class="copyright">
 
-        © 2026 Urban Burger · Todos los derechos reservados
+        © 2026 El Rincón Doradense · Todos los derechos reservados
 
       </div>
 
@@ -1686,7 +1952,7 @@
 
   <a
     class="whatsapp-flotante"
-    href="https://wa.me/573144073259"
+    href="https://wa.me/573208309294"
     target="_blank"
     aria-label="WhatsApp"
   >
@@ -1764,7 +2030,7 @@
         <label class="pedido-campo">Medio de pago *<select name="pago" required><option value="">Seleccionar</option><option>Efectivo</option><option>Transferencia</option><option>Datáfono (consultar)</option></select></label>
         <label class="pedido-campo">Observaciones generales<textarea name="notas" rows="2" maxlength="300" placeholder="Indicaciones para todo el pedido"></textarea></label>
         <button type="submit" class="enviar-pedido">✅ Pedir por WhatsApp</button>
-        <p class="aviso-pedido">Se abrirá WhatsApp con el pedido listo. Debes pulsar Enviar para confirmarlo con el restaurante. Domicilio por confirmar.</p>
+        <p class="aviso-pedido">Se abrirá WhatsApp con el pedido listo. Debes pulsar Enviar para confirmarlo con el restaurante. Domicilio por confirmar. Para llevar: costo adicional $500.</p>
       </form>
     </div>
   </div>
@@ -1772,104 +2038,391 @@
   <script>
   /* ========================================================
      CONFIGURACIÓN - CAMBIAR POR CADA RESTAURANTE
-     Número conservado del sistema original del archivo recibido.
+     WhatsApp configurado con código de país Colombia (+57).
      ======================================================== */
   (() => {
-    const WHATSAPP = "573144073259";
-    const RESTAURANTE = "URBAN BURGER";
+    const WHATSAPP = "573208309294"; // Número de la carta; confirmar que recibe pedidos
+    const RESTAURANTE = "EL RINCÓN DORADENSE";
 
     /* ========================================================
        PRODUCTOS - NOMBRE, RECETA, PRECIO Y CATEGORÍA
-       12 productos conservados del HTML original.
+       53 referencias transcritas de la carta El Rincón Doradense. Sin bebidas.
        Para añadir platos, copiar un objeto y cambiar sus datos.
        ======================================================== */
     const PRODUCTOS = [
-    {
-        "id": "1",
-        "categoria": "Hamburguesas",
-        "nombre": "Burger Clásica",
-        "descripcion": "Carne artesanal, queso cheddar,\n                vegetales frescos y salsa especial.",
-        "precio": 18000
-    },
-    {
-        "id": "2",
-        "categoria": "Hamburguesas",
-        "nombre": "Burger Doble",
-        "descripcion": "Doble carne, doble queso,\n                tocineta y salsa de la casa.",
-        "precio": 24000
-    },
-    {
-        "id": "3",
-        "categoria": "Hamburguesas",
-        "nombre": "Burger Especial",
-        "descripcion": "Carne artesanal, queso,\n                cebolla caramelizada y salsa premium.",
-        "precio": 22000
-    },
-    {
-        "id": "4",
-        "categoria": "Bebidas",
-        "nombre": "Limonada Natural",
-        "descripcion": "Preparada al momento\n                con limón fresco y hielo.",
-        "precio": 7000
-    },
-    {
-        "id": "5",
-        "categoria": "Bebidas",
-        "nombre": "Gaseosa",
-        "descripcion": "Diferentes sabores\n                para acompañar tu comida.",
-        "precio": 5000
-    },
-    {
-        "id": "6",
-        "categoria": "Bebidas",
-        "nombre": "Bebida Especial",
-        "descripcion": "Refrescante mezcla\n                preparada especialmente para la casa.",
-        "precio": 9000
-    },
-    {
-        "id": "7",
-        "categoria": "Entradas",
-        "nombre": "Papas Clásicas",
-        "descripcion": "Papas crocantes\n                recién preparadas.",
-        "precio": 8000
-    },
-    {
-        "id": "8",
-        "categoria": "Entradas",
-        "nombre": "Papas Especiales",
-        "descripcion": "Papas con queso,\n                salsa especial y toppings.",
-        "precio": 13000
-    },
-    {
-        "id": "9",
-        "categoria": "Entradas",
-        "nombre": "Pollo Crunch",
-        "descripcion": "Pollo crocante\n                acompañado de salsa de la casa.",
-        "precio": 16000
-    },
-    {
-        "id": "10",
-        "categoria": "Postres",
-        "nombre": "Torta de Chocolate",
-        "descripcion": "Porción suave y chocolatosa,\n                perfecta para cerrar.",
-        "precio": 10000
-    },
-    {
-        "id": "11",
-        "categoria": "Postres",
-        "nombre": "Postre de la Casa",
-        "descripcion": "Una preparación especial\n                que cambia según disponibilidad.",
-        "precio": 12000
-    },
-    {
-        "id": "12",
-        "categoria": "Postres",
-        "nombre": "Dulce Especial",
-        "descripcion": "Preparación dulce\n                perfecta para acompañar una bebida.",
-        "precio": 9000
-    }
+  {
+    "id": "1",
+    "categoria": "Hamburguesas",
+    "nombre": "Colomburguer",
+    "precio": 12000,
+    "descripcion": "115 g de carne artesanal, lechuga, tomate, maíz tierno, cebolla grille, queso, papa fosforito."
+  },
+  {
+    "id": "2",
+    "categoria": "Hamburguesas",
+    "nombre": "Combo Colomburguer",
+    "precio": 17000,
+    "descripcion": "115 g de carne artesanal, lechuga, tomate, maíz tierno, cebolla grille, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "3",
+    "categoria": "Hamburguesas",
+    "nombre": "Guarinburguer",
+    "precio": 13000,
+    "descripcion": "115 g de carne artesanal, lechuga, tomate, maíz tierno, cebolla grille, queso, papa fosforito. Tocineta."
+  },
+  {
+    "id": "4",
+    "categoria": "Hamburguesas",
+    "nombre": "Combo Guarinburguer",
+    "precio": 18000,
+    "descripcion": "115 g de carne artesanal, lechuga, tomate, maíz tierno, cebolla grille, queso, papa fosforito. Tocineta. · Presentación combo."
+  },
+  {
+    "id": "5",
+    "categoria": "Hamburguesas",
+    "nombre": "Mexiburguer",
+    "precio": 15000,
+    "descripcion": "115 g de carne artesanal, lechuga, tomate, maíz tierno, cebolla grille, queso, papa fosforito. Tocineta, jalapeño."
+  },
+  {
+    "id": "6",
+    "categoria": "Hamburguesas",
+    "nombre": "Combo Mexiburguer",
+    "precio": 20000,
+    "descripcion": "115 g de carne artesanal, lechuga, tomate, maíz tierno, cebolla grille, queso, papa fosforito. Tocineta, jalapeño. · Presentación combo."
+  },
+  {
+    "id": "7",
+    "categoria": "Hamburguesas",
+    "nombre": "Paisaburguer",
+    "precio": 18000,
+    "descripcion": "115 g de carne artesanal, tocineta, carne y pollo desmechado, maíz tierno, tajadas de maduro, lechuga, tomate, cebolla grille, huevo a la plancha, queso, papa fosforito."
+  },
+  {
+    "id": "8",
+    "categoria": "Hamburguesas",
+    "nombre": "Combo Paisaburguer",
+    "precio": 23000,
+    "descripcion": "115 g de carne artesanal, tocineta, carne y pollo desmechado, maíz tierno, tajadas de maduro, lechuga, tomate, cebolla grille, huevo a la plancha, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "9",
+    "categoria": "Perros calientes",
+    "nombre": "Clásico",
+    "precio": 9000,
+    "descripcion": "Salchicha long, cebolla grille, queso, tocineta, papa fosforito."
+  },
+  {
+    "id": "10",
+    "categoria": "Perros calientes",
+    "nombre": "Combo Clásico",
+    "precio": 14000,
+    "descripcion": "Salchicha long, cebolla grille, queso, tocineta, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "11",
+    "categoria": "Perros calientes",
+    "nombre": "Americano",
+    "precio": 10500,
+    "descripcion": "Salchicha americana, cebolla grille, queso, tocineta, papa fosforito."
+  },
+  {
+    "id": "12",
+    "categoria": "Perros calientes",
+    "nombre": "Combo Americano",
+    "precio": 15500,
+    "descripcion": "Salchicha americana, cebolla grille, queso, tocineta, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "13",
+    "categoria": "Perros calientes",
+    "nombre": "Choriperro",
+    "precio": 12000,
+    "descripcion": "Chorizo, tocineta, cebolla grille, queso, maíz tierno, papa fosforito."
+  },
+  {
+    "id": "14",
+    "categoria": "Perros calientes",
+    "nombre": "Combo Choriperro",
+    "precio": 17000,
+    "descripcion": "Chorizo, tocineta, cebolla grille, queso, maíz tierno, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "15",
+    "categoria": "Perros calientes",
+    "nombre": "Super perro",
+    "precio": 16500,
+    "descripcion": "Doble salchicha, carne y pollo desmechado, maíz tierno, doble queso, tocineta, papa fosforito."
+  },
+  {
+    "id": "16",
+    "categoria": "Perros calientes",
+    "nombre": "Combo Super perro",
+    "precio": 21500,
+    "descripcion": "Doble salchicha, carne y pollo desmechado, maíz tierno, doble queso, tocineta, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "17",
+    "categoria": "Salchipapas",
+    "nombre": "Clásica",
+    "precio": 10000,
+    "descripcion": "Papa a la francesa, salchicha llanera, doble queso, tocineta, papa fosforito."
+  },
+  {
+    "id": "18",
+    "categoria": "Salchipapas",
+    "nombre": "Super especial",
+    "precio": 16500,
+    "descripcion": "Papa a la francesa, salchicha llanera, carne y pollo desmechado, doble queso, doble tocineta, papa fosforito."
+  },
+  {
+    "id": "19",
+    "categoria": "Salchipapas",
+    "nombre": "Mazorcada super",
+    "precio": 17500,
+    "descripcion": "Carne y pollo desmechado, papa a la francesa, salchicha llanera, maíz tierno, doble queso, doble tocineta."
+  },
+  {
+    "id": "20",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa de pollo",
+    "precio": 9000,
+    "descripcion": "Pollo desmechado, papa fosforito, queso."
+  },
+  {
+    "id": "21",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa de pollo",
+    "precio": 14000,
+    "descripcion": "Pollo desmechado, papa fosforito, queso. · Presentación combo."
+  },
+  {
+    "id": "22",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa de carne",
+    "precio": 10000,
+    "descripcion": "Carne desmechada, papa fosforito, queso."
+  },
+  {
+    "id": "23",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa de carne",
+    "precio": 15000,
+    "descripcion": "Carne desmechada, papa fosforito, queso. · Presentación combo."
+  },
+  {
+    "id": "24",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa mixta",
+    "precio": 10500,
+    "descripcion": "Carne y pollo desmechado, queso, papa fosforito."
+  },
+  {
+    "id": "25",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa mixta",
+    "precio": 15500,
+    "descripcion": "Carne y pollo desmechado, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "26",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa pollo champiñones",
+    "precio": 12000,
+    "descripcion": "Pollo desmechado, champiñones, queso, maíz tierno, papa fosforito."
+  },
+  {
+    "id": "27",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa pollo champiñones",
+    "precio": 17000,
+    "descripcion": "Pollo desmechado, champiñones, queso, maíz tierno, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "28",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa tornado",
+    "precio": 14000,
+    "descripcion": "Carne y pollo desmechado, maíz tierno, chorizo, tocineta, queso, papa fosforito."
+  },
+  {
+    "id": "29",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa tornado",
+    "precio": 19000,
+    "descripcion": "Carne y pollo desmechado, maíz tierno, chorizo, tocineta, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "30",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa ranchera",
+    "precio": 14500,
+    "descripcion": "Carne y pollo desmechado, chicharrón natural, chorizo, queso, papa fosforito."
+  },
+  {
+    "id": "31",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa ranchera",
+    "precio": 19500,
+    "descripcion": "Carne y pollo desmechado, chicharrón natural, chorizo, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "32",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa mexicana",
+    "precio": 14500,
+    "descripcion": "Carne desmechada, salsa de guacamole, tocineta, jalapeño, chorizo, maíz, queso, papa fosforito."
+  },
+  {
+    "id": "33",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa mexicana",
+    "precio": 19500,
+    "descripcion": "Carne desmechada, salsa de guacamole, tocineta, jalapeño, chorizo, maíz, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "34",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa antioqueña",
+    "precio": 15500,
+    "descripcion": "Carne desmechada, tajadas de maduro, chorizo, tocineta, aguacate, queso, papa fosforito."
+  },
+  {
+    "id": "35",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa antioqueña",
+    "precio": 20500,
+    "descripcion": "Carne desmechada, tajadas de maduro, chorizo, tocineta, aguacate, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "36",
+    "categoria": "Arepas rellenas",
+    "nombre": "Arepa montañera",
+    "precio": 16500,
+    "descripcion": "Carne y pollo desmechado, aguacate, tajadas de maduro, tocineta, queso, maíz tierno, papa fosforito."
+  },
+  {
+    "id": "37",
+    "categoria": "Arepas rellenas",
+    "nombre": "Combo Arepa montañera",
+    "precio": 21500,
+    "descripcion": "Carne y pollo desmechado, aguacate, tajadas de maduro, tocineta, queso, maíz tierno, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "38",
+    "categoria": "Patacones rellenos",
+    "nombre": "Patacón de carne",
+    "precio": 12500,
+    "descripcion": "Carne desmechada, queso, tocineta, papa fosforito."
+  },
+  {
+    "id": "39",
+    "categoria": "Patacones rellenos",
+    "nombre": "Combo Patacón de carne",
+    "precio": 17500,
+    "descripcion": "Carne desmechada, queso, tocineta, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "40",
+    "categoria": "Patacones rellenos",
+    "nombre": "Patacón caldense",
+    "precio": 14500,
+    "descripcion": "Carne y pollo desmechado, maíz tierno, tocineta, papa fosforito."
+  },
+  {
+    "id": "41",
+    "categoria": "Patacones rellenos",
+    "nombre": "Combo Patacón caldense",
+    "precio": 19500,
+    "descripcion": "Carne y pollo desmechado, maíz tierno, tocineta, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "42",
+    "categoria": "Patacones rellenos",
+    "nombre": "Patacón Jalisco",
+    "precio": 16000,
+    "descripcion": "Carne desmechada, jalapeño, queso, tocineta, chorizo, salsa de guacamole, maíz tierno, papa fosforito."
+  },
+  {
+    "id": "43",
+    "categoria": "Patacones rellenos",
+    "nombre": "Combo Patacón Jalisco",
+    "precio": 21500,
+    "descripcion": "Carne desmechada, jalapeño, queso, tocineta, chorizo, salsa de guacamole, maíz tierno, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "44",
+    "categoria": "Patacones rellenos",
+    "nombre": "Patacón paisa",
+    "precio": 17000,
+    "descripcion": "Carne desmechada, aguacate, tocineta, chorizo, maíz tierno, queso, papa fosforito."
+  },
+  {
+    "id": "45",
+    "categoria": "Patacones rellenos",
+    "nombre": "Combo Patacón paisa",
+    "precio": 22000,
+    "descripcion": "Carne desmechada, aguacate, tocineta, chorizo, maíz tierno, queso, papa fosforito. · Presentación combo."
+  },
+  {
+    "id": "46",
+    "categoria": "Adiciones",
+    "nombre": "Carne desmechada",
+    "precio": 5500,
+    "descripcion": "Adición a tu pedido."
+  },
+  {
+    "id": "47",
+    "categoria": "Adiciones",
+    "nombre": "Pollo desmechado",
+    "precio": 4500,
+    "descripcion": "Adición a tu pedido."
+  },
+  {
+    "id": "48",
+    "categoria": "Adiciones",
+    "nombre": "Carne de hamburguesa",
+    "precio": 5500,
+    "descripcion": "Adición a tu pedido."
+  },
+  {
+    "id": "49",
+    "categoria": "Adiciones",
+    "nombre": "Tajadas de maduro",
+    "precio": 3000,
+    "descripcion": "Adición a tu pedido."
+  },
+  {
+    "id": "50",
+    "categoria": "Adiciones",
+    "nombre": "Papas a la francesa",
+    "precio": 4000,
+    "descripcion": "Adición a tu pedido."
+  },
+  {
+    "id": "51",
+    "categoria": "Adiciones",
+    "nombre": "Huevos de codorniz (6 und)",
+    "precio": 3500,
+    "descripcion": "Adición a tu pedido."
+  },
+  {
+    "id": "52",
+    "categoria": "Adiciones",
+    "nombre": "Salchicha picada",
+    "precio": 3000,
+    "descripcion": "Adición a tu pedido."
+  },
+  {
+    "id": "53",
+    "categoria": "Adiciones",
+    "nombre": "Tajada de queso (2 und)",
+    "precio": 2000,
+    "descripcion": "Adición a tu pedido."
+  }
 ];
-    const ICONOS = {Hamburguesas:"🍔", Bebidas:"🥤", Entradas:"🍟", Postres:"🍰"};
+    const ICONOS = {Hamburguesas:"🍔", Salchipapas:"🍟", "Perros calientes":"🌭", Patacones:"🍌", Picadas:"🥩", "Otros platos":"🔥"};
     const formato = valor => "$" + Number(valor).toLocaleString("es-CO");
     const carrito = new Map();
     let categoriaActual = "Hamburguesas";
@@ -1878,18 +2431,7 @@
     /* ========================================================
        GUARDAR Y RECUPERAR EL CARRITO
        ======================================================== */
-    try {
-      const guardado = JSON.parse(localStorage.getItem("urban-burger-esencial-carrito") || "[]");
-      if(Array.isArray(guardado)) guardado.forEach(x => {
-        if(PRODUCTOS.some(p=>p.id===x.id) && Number.isInteger(x.cantidad) && x.cantidad>0 && x.cantidad<=100) {
-          const key = `${x.id}||${x.nota || ""}`;
-          carrito.set(key,{id:x.id,nota:String(x.nota||"").slice(0,180),cantidad:x.cantidad});
-        }
-      });
-    } catch(err) { console.warn("No se pudo recuperar el carrito",err); }
-    const guardar = () => {
-      try { localStorage.setItem("urban-burger-esencial-carrito",JSON.stringify([...carrito.values()])); } catch(err) {}
-    };
+    const guardar = () => {};
 
     /* ========================================================
        CATEGORÍAS ACTIVAS - BORDE QUE CAMBIA DE COLOR
@@ -1902,7 +2444,7 @@
       boton.textContent=`${ICONOS[cat]||"🍽️"}  ${cat}`;
       boton.dataset.categoria=cat;
       boton.addEventListener("click",()=>{
-        categoriaActual=cat;elegido=null;renderizarMenu();
+        categoriaActual=cat;renderizarMenu();document.getElementById("cat-"+cat).scrollIntoView({behavior:"smooth",block:"start"});
       });
       contenedorPestanas.append(boton);
     });
@@ -1917,7 +2459,9 @@
         b.setAttribute("aria-pressed",String(activo));
       });
       contenedorProductos.replaceChildren();
-      PRODUCTOS.filter(p=>p.categoria===categoriaActual).forEach(p=>{
+      let ultimaCategoria = null;
+      PRODUCTOS.forEach(p=>{
+        if(p.categoria!==ultimaCategoria){const h=document.createElement("h2");h.className="grupo-menu";h.id="cat-"+p.categoria;h.textContent=p.categoria;contenedorProductos.append(h);ultimaCategoria=p.categoria;}
         const tarjeta=document.createElement("article");
         tarjeta.className="plato-item"+(elegido===p.id?" seleccionado":"");
         const fila=document.createElement("div");fila.className="plato-linea";
@@ -2022,7 +2566,7 @@
     const entrega=document.getElementById("entregaPedido"),direccion=document.getElementById("direccionPedido"),campo=document.getElementById("campoDireccion");
     entrega.addEventListener("change",()=>{const domicilio=entrega.value==="Domicilio";campo.hidden=!domicilio;direccion.required=domicilio;});
     document.getElementById("formularioPedido").addEventListener("submit",e=>{
-      e.preventDefault();if(!carrito.size){alert("El carrito está vacío.");return;}
+      e.preventDefault();if(!WHATSAPP){alert("El WhatsApp del restaurante está pendiente de configurar.");return;}if(!carrito.size){alert("El carrito está vacío.");return;}
       const d=new FormData(e.currentTarget),lineas=[];let total=0;
       carrito.forEach(item=>{
         const p=PRODUCTOS.find(x=>x.id===item.id);if(!p)return;
@@ -2033,7 +2577,7 @@
       window.location.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
     });
     const enlaceContacto=document.querySelector(".whatsapp-flotante");
-    if(enlaceContacto)enlaceContacto.href=`https://wa.me/${WHATSAPP}`;
+    if(enlaceContacto)enlaceContacto.href=WHATSAPP?`https://wa.me/${WHATSAPP}`:"#ubicacion";
     renderizarMenu();actualizarCarrito();
   })();
   </script>
@@ -2052,40 +2596,11 @@
 
   <!-- ========================================================
        CARGA SEGURA DE PORTADA
-       La imagen está en imagenes/portada.jpg, según el repositorio actual.
+       La imagen externa está en imagenes/portada.webp.
        La composición se activa solo cuando la imagen cargó bien.
        Si falta la imagen, los textos y botones siguen visibles.
        ======================================================== -->
-  <script id="cargaPortadaMovil">
-    (() => {
-      const pantallaMovil = window.matchMedia('(max-width: 720px)');
-      let cargaIniciada = false;
-
-      function cargarPortada() {
-        if (!pantallaMovil.matches || cargaIniciada) return;
-        cargaIniciada = true;
-        const portada = new Image();
-        portada.onload = () => {
-          if (portada.naturalWidth > 0 && portada.naturalHeight > 0) {
-            document.documentElement.classList.add('portada-cargada');
-          }
-        };
-        portada.onerror = () => {
-          cargaIniciada = false;
-          document.documentElement.classList.remove('portada-cargada');
-          console.warn('No se encontró imagenes/portada.jpg. Se mantiene el inicio con textos y botones visibles.');
-        };
-        portada.src = './imagenes/portada.jpg?v=3';
-      }
-
-      cargarPortada();
-      if (pantallaMovil.addEventListener) {
-        pantallaMovil.addEventListener('change', cargarPortada);
-      } else {
-        pantallaMovil.addListener(cargarPortada);
-      }
-    })();
-  </script>
+  
 
 </body>
 </html>
